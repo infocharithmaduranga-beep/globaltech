@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="pcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080e1a"/>
+      <stop offset="100%" stop-color="#131f36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#pcBg)"/>
+  <g stroke="#06b6d4" stroke-opacity="0.06">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M0 500 H800"/>
+    <path d="M100 0 V600 M200 0 V600 M300 0 V600 M400 0 V600 M500 0 V600 M600 0 V600 M700 0 V600"/>
+  </g>
+
+  <!-- Open Desktop Tower -->
+  <g transform="translate(110, 75)">
+    <rect width="340" height="445" rx="16" fill="#0d1526" stroke="#334155" stroke-width="3"/>
+    <rect x="24" y="24" width="292" height="397" rx="10" fill="#070c17" stroke="#1e293b" stroke-width="2"/>
+
+    <!-- Motherboard -->
+    <rect x="44" y="46" width="215" height="260" rx="8" fill="#111c33" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="2"/>
+    <!-- CPU Cooler Fan -->
+    <circle cx="132" cy="130" r="42" fill="#091224" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="132" cy="130" r="14" fill="#06b6d4"/>
+    <path d="M132 94 V166 M96 130 H168" stroke="#22d3ee" stroke-width="3"/>
+    <!-- RAM Slots -->
+    <rect x="195" y="75" width="10" height="90" rx="2" fill="#f59e0b"/>
+    <rect x="212" y="75" width="10" height="90" rx="2" fill="#06b6d4"/>
+    <rect x="229" y="75" width="10" height="90" rx="2" fill="#f59e0b"/>
+    <!-- GPU Card -->
+    <rect x="58" y="218" width="190" height="46" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="105" cy="241" r="15" fill="#091224" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="165" cy="241" r="15" fill="#091224" stroke="#38bdf8" stroke-width="2"/>
+    <!-- Power Supply -->
+    <rect x="44" y="330" width="165" height="72" rx="6" fill="#17253f" stroke="#475569" stroke-width="2"/>
+    <text x="126" y="372" fill="#94a3b8" font-family="monospace" font-size="14" text-anchor="middle">PSU 750W OK</text>
+  </g>
+
+  <!-- Diagnostic Screen & Precision Tools -->
+  <g transform="translate(490, 115)">
+    <rect width="235" height="170" rx="12" fill="#0a1324" stroke="#22d3ee" stroke-width="2"/>
+    <text x="20" y="36" fill="#22d3ee" font-family="monospace" font-size="13" font-weight="700">HARDWARE DIAGNOSTICS</text>
+    <text x="20" y="68" fill="#10b981" font-family="monospace" font-size="12">[PASS] CPU TEMP: 42 C</text>
+    <text x="20" y="94" fill="#10b981" font-family="monospace" font-size="12">[PASS] NVMe SSD: 100%</text>
+    <text x="20" y="120" fill="#10b981" font-family="monospace" font-size="12">[PASS] DDR4 RAM: 16GB</text>
+    <text x="20" y="146" fill="#f59e0b" font-family="monospace" font-size="12">[OK]   PSU RAIL: 12.0V</text>
+  </g>
+
+  <!-- Screwdriver / Repair Kit Badge -->
+  <g transform="translate(490, 325)">
+    <rect width="235" height="190" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <text x="22" y="40" fill="#f1f5f9" font-family="sans-serif" font-size="16" font-weight="700">PC REPAIR &amp; UPGRADE</text>
+    <rect x="22" y="62" width="190" height="24" rx="5" fill="#1e293b"/>
+    <text x="34" y="79" fill="#94a3b8" font-family="sans-serif" font-size="12">Motherboard &amp; PSU Repair</text>
+    <rect x="22" y="96" width="190" height="24" rx="5" fill="#1e293b"/>
+    <text x="34" y="113" fill="#94a3b8" font-family="sans-serif" font-size="12">NVMe SSD &amp; RAM Upgrades</text>
+    <rect x="22" y="130" width="190" height="24" rx="5" fill="#1e293b"/>
+    <text x="34" y="147" fill="#94a3b8" font-family="sans-serif" font-size="12">Thermal Paste &amp; Cleaning</text>
+  </g>
+</svg>

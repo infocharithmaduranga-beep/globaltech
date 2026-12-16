@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="softBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="100%" stop-color="#111d36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#softBg)"/>
+
+  <!-- Main Workstation Monitor -->
+  <g transform="translate(115, 85)">
+    <rect width="570" height="350" rx="16" fill="#0c1526" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="20" y="20" width="530" height="310" rx="8" fill="#050b16"/>
+
+    <!-- Window Top Bar -->
+    <rect x="20" y="20" width="530" height="36" rx="8" fill="#0f1d36"/>
+    <circle cx="44" cy="38" r="6" fill="#f43f5e"/>
+    <circle cx="64" cy="38" r="6" fill="#f59e0b"/>
+    <circle cx="84" cy="38" r="6" fill="#10b981"/>
+    <text x="115" y="42" fill="#e2e8f0" font-family="monospace" font-size="13">GTSS SYSTEM DEPLOYMENT &amp; SOFTWARE SUITE</text>
+
+    <!-- Progress Bars -->
+    <text x="48" y="92" fill="#22d3ee" font-family="sans-serif" font-size="15" font-weight="700">Operating System &amp; Driver Deployment</text>
+    <rect x="48" y="106" width="474" height="16" rx="8" fill="#1e293b"/>
+    <rect x="48" y="106" width="450" height="16" rx="8" fill="#06b6d4"/>
+
+    <text x="48" y="158" fill="#f1f5f9" font-family="sans-serif" font-size="14" font-weight="600">Office Suite, Antivirus &amp; Security Patching</text>
+    <rect x="48" y="172" width="474" height="16" rx="8" fill="#1e293b"/>
+    <rect x="48" y="172" width="474" height="16" rx="8" fill="#10b981"/>
+
+    <text x="48" y="224" fill="#f1f5f9" font-family="sans-serif" font-size="14" font-weight="600">Backup, Data Recovery &amp; Optimization</text>
+    <rect x="48" y="238" width="474" height="16" rx="8" fill="#1e293b"/>
+    <rect x="48" y="238" width="410" height="16" rx="8" fill="#f59e0b"/>
+
+    <!-- Status Chips -->
+    <rect x="48" y="278" width="145" height="32" rx="6" fill="#064e3b" stroke="#10b981"/>
+    <text x="120" y="299" fill="#6ee7b7" font-family="monospace" font-size="12" text-anchor="middle">WIN 11 PRO OK</text>
+    <rect x="212" y="278" width="145" height="32" rx="6" fill="#083344" stroke="#06b6d4"/>
+    <text x="284" y="299" fill="#67e8f9" font-family="monospace" font-size="12" text-anchor="middle">DRIVERS SYNCED</text>
+    <rect x="376" y="278" width="145" height="32" rx="6" fill="#451a03" stroke="#f59e0b"/>
+    <text x="448" y="299" fill="#fcd34d" font-family="monospace" font-size="12" text-anchor="middle">SHIELD ACTIVE</text>
+
+    <!-- Monitor Stand -->
+    <rect x="250" y="350" width="70" height="58" fill="#1e293b"/>
+    <rect x="185" y="406" width="200" height="16" rx="8" fill="#334155"/>
+  </g>
+</svg>
